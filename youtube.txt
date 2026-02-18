@@ -1,0 +1,1 @@
+[{"name": "Shahroz and Data Science", "time": "69 hrs"}, {"name": "Shahroz and AI", "time": "15 hrs"}, {"name": "Shahroz, AI & Embedded Systems", "time": "7 hrs"}]
